@@ -8,6 +8,16 @@
   scroll-snap-type: y mandatory;
 }
 
+* {
+  scrollbar-width: thin;
+}
+
+html,
+body {
+  width: 100%;
+  overflow-x: hidden;
+}
+
 body,
 dialog {
   @apply text-base font-medium  text-gray-600;

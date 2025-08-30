@@ -59,7 +59,7 @@ function WorkModal({
           </button>
         </JobGradientBox>
       </div>
-      <div className="flex flex-1 flex-col gap-10 overflow-scroll p-12">
+      <div className="flex flex-1 flex-col gap-10 overflow-auto overflow-x-hidden p-12">
         <div className="flex flex-col gap-2">
           <div className="flex flex-col gap-1">
             <h4 className="text-xl font-bold md:text-2xl">{jobTitle}</h4>

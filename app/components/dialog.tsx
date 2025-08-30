@@ -56,7 +56,7 @@ function Dialog({
                 },
               }}
               exit={{ opacity: 0, y: 10, transition: { duration: 0.2 } }}
-              className={cx(className, 'fixed z-50 overflow-scroll shadow-xl')}
+              className={cx(className, 'fixed z-50 overflow-hidden shadow-xl')}
               open
             >
               {children}
