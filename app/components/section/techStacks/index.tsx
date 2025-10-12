@@ -111,7 +111,7 @@ function TechStacks({
         <div className="grid w-full grid-cols-2 gap-10 md:grid-cols-3">
           {allSkillsByType.map(({ type, skills }, key) => (
             <div key={key} className="flex flex-col gap-10">
-              <p className="text-sm font-semibold text-primary opacity-90 first-letter:uppercase">
+              <p className="text-sm font-semibold text-primary first-letter:uppercase">
                 {type}
               </p>
               <div className="flex flex-col gap-4">

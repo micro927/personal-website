@@ -21,9 +21,9 @@ function Education({ educations }: { educations: Education[] }) {
                   <FaPlus size={20} />
                 </div>
                 <div className="gap-2">
-                  <h5 className="text-base font-bold md:text-lg">
+                  <h4 className="text-base font-bold md:text-lg">
                     {levelTitle} ({yearGrad})
-                  </h5>
+                  </h4>
                   <p className="text-xs md:text-sm">{institute}</p>
                 </div>
               </div>
