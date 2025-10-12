@@ -82,7 +82,7 @@ function TechStacks({
       <div className="flex flex-col gap-10">
         <h3 className="text-3xl font-bold">Tech stacks</h3>
         <hr />
-        <h5 className="text-sm font-semibold text-gray-500">Current work</h5>
+        <h4 className="text-sm font-semibold text-gray-500">Current work</h4>
 
         <motion.div
           variants={currentWorkSkillContainerVariants}
@@ -105,13 +105,13 @@ function TechStacks({
           ))}
         </motion.div>
         <hr />
-        <h5 className="text-sm font-semibold text-gray-500" ref={triggerRef}>
+        <h4 className="text-sm font-semibold text-gray-500" ref={triggerRef}>
           All Experienced skills
-        </h5>
+        </h4>
         <div className="grid w-full grid-cols-2 gap-10 md:grid-cols-3">
           {allSkillsByType.map(({ type, skills }, key) => (
             <div key={key} className="flex flex-col gap-10">
-              <p className="text-sm font-semibold text-primary opacity-70 first-letter:uppercase">
+              <p className="text-sm font-semibold text-primary opacity-90 first-letter:uppercase">
                 {type}
               </p>
               <div className="flex flex-col gap-4">

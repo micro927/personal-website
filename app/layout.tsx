@@ -5,6 +5,8 @@ import './globals.css';
 const nunitoSans = Nunito_Sans({
   subsets: ['latin'],
   weight: ['500', '600', '700', '800'],
+  display: 'swap',
+  preload: true,
 });
 
 export const metadata: Metadata = {

@@ -1,6 +1,6 @@
 import { FaPlus } from 'react-icons/fa';
 import SectionBox from '../../sectionBox';
-import { Education } from '@/app/core/types/data';
+import type { Education } from '@/app/core/types/data';
 
 function Education({ educations }: { educations: Education[] }) {
   return (
