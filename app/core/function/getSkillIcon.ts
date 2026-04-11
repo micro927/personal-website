@@ -20,6 +20,7 @@ import {
   SiSocketdotio,
   SiRedux,
   SiAngularjs,
+  SiAstro,
 } from 'react-icons/si';
 import { TechSkillIdEnum } from '../types/data';
 
@@ -45,6 +46,7 @@ export function getSkillIcon(skillId: TechSkillIdEnum) {
     [TechSkillIdEnum.RXJS]: SiReactivex,
     [TechSkillIdEnum.REDUX]: SiRedux,
     [TechSkillIdEnum.WEBSOCKET]: SiSocketdotio,
+    [TechSkillIdEnum.ASTRO]: SiAstro,
   };
   return skillIconMapping?.[skillId] ?? undefined;
 }

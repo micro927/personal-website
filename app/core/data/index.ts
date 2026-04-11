@@ -105,6 +105,7 @@ export const data: Data = {
         TechSkillIdEnum.JS,
         TechSkillIdEnum.CSS,
         TechSkillIdEnum.ANGULARJS,
+        TechSkillIdEnum.ASTRO,
         TechSkillIdEnum.REDUX,
         TechSkillIdEnum.WEBSOCKET,
       ],
@@ -251,6 +252,12 @@ export const data: Data = {
       skillTitle: 'Docker (Beginner)',
       type: TechSkillTypeEnum.OPERATION,
       level: 2,
+    },
+    {
+      skillId: TechSkillIdEnum.ASTRO,
+      skillTitle: 'Astro',
+      type: TechSkillTypeEnum.FRONTEND,
+      level: 5,
     },
   ],
   languageSkills: [

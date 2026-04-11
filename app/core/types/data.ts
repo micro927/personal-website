@@ -34,6 +34,7 @@ export enum TechSkillIdEnum {
   RXJS = 'rxjs',
   REDUX = 'redux',
   WEBSOCKET = 'websocket',
+  ASTRO = 'astro',
 }
 
 export enum LanguageSkillLevelEnum {
